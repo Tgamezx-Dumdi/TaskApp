@@ -1,0 +1,13 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.idea/
+.vscode/
+ios/Pods/
+ios/.symlinks/
+macos/Pods/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+android/.gradle/
+android/local.properties
